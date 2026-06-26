@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Howard Jahre — Misconduct Timeline | In re Kahan No. 24-11592</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Arial, sans-serif; background: #f5f5f5; color: #1a1a1a; }
+  .page { max-width: 900px; margin: 0 auto; padding: 28px 20px 60px; }
+
+  .header { background: #1F4E79; color: white; padding: 22px 28px; border-radius: 8px; margin-bottom: 10px; }
+  .header h1 { font-size: 20px; font-weight: bold; }
+  .header p { font-size: 12px; opacity: 0.75; margin-top: 5px; }
+
+  .confidential { background: #C00000; color: white; text-align: center; padding: 6px; font-size: 11px; font-weight: bold; letter-spacing: 1px; border-radius: 4px; margin-bottom: 16px; }
+
+  .origin-box { background: #EFF7FF; border: 1.5px solid #2E75B6; border-radius: 6px; padding: 14px 18px; margin-bottom: 16px; }
+  .origin-box h3 { font-size: 12px; font-weight: bold; color: #1F4E79; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 8px; }
+  .origin-box p { font-size: 12px; line-height: 1.6; }
+  .chain { display: flex; align-items: center; flex-wrap: wrap; gap: 5px; margin-top: 10px; }
+  .chain-node { background: #1F4E79; color: white; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: bold; }
+  .chain-arrow { color: #C55A11; font-size: 16px; font-weight: bold; }
+
+  .legend { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 20px; padding: 10px 14px; background: white; border-radius: 6px; border: 1px solid #e0e0e0; }
+  .legend-item { display: flex; align-items: center; gap: 6px; font-size: 11px; font-weight: bold; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
+
+  .phase { margin-bottom: 10px; }
+  .phase-label { font-size: 13px; font-weight: bold; color: #1F4E79; background: #D5E8F0; padding: 6px 14px; border-radius: 4px; margin-bottom: 8px; display: inline-block; }
+
+  .events { display: flex; flex-direction: column; gap: 6px; padding-left: 14px; border-left: 3px solid #d0d0d0; margin-left: 10px; }
+
+  .event { background: white; border-radius: 6px; padding: 10px 14px; border-left: 4px solid #ccc; box-shadow: 0 1px 3px rgba(0,0,0,0.07); }
+  .event-header { display: flex; gap: 10px; align-items: flex-start; flex-wrap: wrap; }
+  .event-date { font-size: 10.5px; font-weight: bold; color: #555; min-width: 90px; padding-top: 2px; white-space: nowrap; }
+  .event-body { flex: 1; }
+  .tag { font-size: 9px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px; padding: 2px 7px; border-radius: 3px; display: inline-block; margin-bottom: 4px; }
+  .event-text { font-size: 12px; line-height: 1.5; }
+  .quote { font-size: 11px; color: #444; font-style: italic; border-left: 3px solid #ccc; padding-left: 9px; margin-top: 6px; }
+  .thread-id { font-size: 9.5px; color: #999; margin-top: 4px; font-style: italic; }
+
+  /* category colors */
+  .origin  { border-left-color: #2E75B6; } .origin .tag  { background:#BDD7EE; color:#1F4E79; }
+  .fraud   { border-left-color: #C00000; } .fraud .tag   { background:#FFE0E0; color:#C00000; }
+  .trustee { border-left-color: #1F4E79; } .trustee .tag { background:#D5E8F0; color:#1F4E79; }
+  .frongillo { border-left-color: #7B5EA7; } .frongillo .tag { background:#EDE7F6; color:#7B5EA7; }
+  .conflict  { border-left-color: #C55A11; } .conflict .tag  { background:#FCE4D6; color:#C55A11; }
+  .warning { border-left-color: #C00000; background: #FFF8F8; }
+  .warning .tag { background: #C00000; color: white; }
+
+  .critical { border-left-color: #C00000; background: #FFF0F0; }
+  .critical .tag { background: #C00000; color: white; }
+
+  .roles-box { background: white; border: 1.5px solid #1F4E79; border-radius: 6px; padding: 16px 20px; margin-top: 20px; margin-bottom: 20px; }
+  .roles-box h3 { color: #1F4E79; font-size: 13px; margin-bottom: 10px; }
+  .roles-box table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .roles-box td { padding: 5px 8px; border-bottom: 1px solid #f0f0f0; vertical-align: top; }
+  .roles-box td:first-child { font-weight: bold; color: #C00000; width: 30%; }
+
+  .footer { text-align: center; font-size: 10px; color: #aaa; margin-top: 30px; padding-top: 12px; border-top: 1px solid #e0e0e0; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="confidential">PRIVILEGED &amp; CONFIDENTIAL — PREPARED FOR ATTORNEY REVIEW — DO NOT DISTRIBUTE</div>
+
+  <div class="header">
+    <h1>Howard Jahre — Chronological Misconduct Timeline</h1>
+    <p>In re Jason M. Kahan, No. 24-11592 (Chapter 7, Bankr. D. Mass.) &nbsp;|&nbsp; Source: jk@jasonkahan.com Gmail Records</p>
+  </div>
+
+  <div class="origin-box">
+    <h3>How Howard Jahre Entered the Case</h3>
+    <p>Howard's very first email (June 10, 2024) was to Ken Cuccinelli — not Jason — and he explicitly identified himself as: <strong>"I represent the lender's agent, Blue Ridge Digital Assets LLC."</strong> He was referred by Brad Hoffman via Eric Lomas and Jason Mandel. Eric Lomas confirmed he had no prior working relationship with Howard. As late as September 26, 2024, Lomas introduced Howard to bankruptcy counsel Barry Levine as <em>"the Attorney for the investor"</em> — never Jason's attorney.</p>
+    <div class="chain">
+      <span class="chain-node">Brad Hoffman</span><span class="chain-arrow">→</span>
+      <span class="chain-node">Eric Lomas / Jason Mandel</span><span class="chain-arrow">→</span>
+      <span class="chain-node">Howard Jahre (Blue Ridge's attorney)</span><span class="chain-arrow">→</span>
+      <span class="chain-node">Ken Cuccinelli</span><span class="chain-arrow">→</span>
+      <span class="chain-node">Jason Kahan</span>
+    </div>
+  </div>
+
+  <div class="legend">
+    <div class="legend-item"><div class="dot" style="background:#2E75B6"></div> Origin / Role</div>
+    <div class="legend-item"><div class="dot" style="background:#C00000"></div> Fraud / Attestation</div>
+    <div class="legend-item"><div class="dot" style="background:#1F4E79"></div> Trustee Contact</div>
+    <div class="legend-item"><div class="dot" style="background:#7B5EA7"></div> Frongillo / Cuccinelli</div>
+    <div class="legend-item"><div class="dot" style="background:#C55A11"></div> Conflict of Interest</div>
+    <div class="legend-item"><div class="dot" style="background:#C00000; border-radius:2px"></div> ⚠ Written Instruction Ignored</div>
+  </div>
+
+  <!-- PHASE 1 -->
+  <div class="phase">
+    <div class="phase-label">Phase 1: June–September 2024 — Howard as the Investor's Attorney</div>
+    <div class="events">
+
+      <div class="event origin">
+        <div class="event-header">
+          <div class="event-date">Jun 10, 2024</div>
+          <div class="event-body">
+            <span class="tag">Origin — First Email</span>
+            <div class="event-text">Howard's first contact: email to Ken Cuccinelli, CC: Eric Lomas and Jason Mandel. He explicitly identifies himself as the investor's attorney and attaches an NDNCA for Jason to sign as borrower.</div>
+            <div class="quote">"I got your contact info from Eric Lomas and Jason Mandel...I represent the lender's agent, Blue Ridge Digital Assets LLC."</div>
+            <div class="thread-id">Thread: 19003857e018777e</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event origin">
+        <div class="event-header">
+          <div class="event-date">Jul 12, 2024</div>
+          <div class="event-body">
+            <span class="tag">Origin — First Contact with Jason</span>
+            <div class="event-text">Eric Lomas formally introduces Howard to Jason: "Howard - Jason is just back from Europe... you and your investor to discuss what they are hoping to do." Howard's reply: <strong>"Thanks Eric and Nice to meet you Jason. My investor lives on the West Coast."</strong> Howard's role as investor's representative is unambiguous.</div>
+            <div class="thread-id">Thread: 190a7a0d9c75780e</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event origin">
+        <div class="event-header">
+          <div class="event-date">Jul 15–24, 2024</div>
+          <div class="event-body">
+            <span class="tag">Origin — Negotiating Against Jason</span>
+            <div class="event-text">Howard transmits counterproposals from investor Blake Simpson (Blue Ridge) to Ken Cuccinelli — requiring Jason to surrender 30–45% of his BTC recovery and pledge 75–100% RE collateral. Howard is at the table opposing Jason's interests with no conflict disclosure.</div>
+            <div class="thread-id">Thread: 190b825562487990</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event origin">
+        <div class="event-header">
+          <div class="event-date">Sep 26, 2024</div>
+          <div class="event-body">
+            <span class="tag">Origin — Introduced to Bankruptcy Counsel</span>
+            <div class="event-text">Eric Lomas emails bankruptcy attorney Barry Levine. Three months after Howard began advising Jason, his own introducer still describes him as the investor's attorney.</div>
+            <div class="quote">"Howard is the Attorney for the investor that is funding Jason's crypto/real estate transaction."</div>
+            <div class="thread-id">Thread: 1922f4335e073da6</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- PHASE 2 -->
+  <div class="phase">
+    <div class="phase-label">Phase 2: September–November 2024 — Fraud &amp; Frongillo Engagement</div>
+    <div class="events">
+
+      <div class="event frongillo">
+        <div class="event-header">
+          <div class="event-date">Sep 27, 2024</div>
+          <div class="event-body">
+            <span class="tag">Frongillo — Introduced</span>
+            <div class="event-text">Howard emails Frongillo, calling Jason "my client" for the first time — with no retainer. Howard had already extensively briefed Frongillo outside Jason's knowledge: "Yes Tom knows a lot about the case."</div>
+            <div class="thread-id">Thread: 19234a6a6d1f3f7e</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event fraud">
+        <div class="event-header">
+          <div class="event-date">Oct 14, 2024</div>
+          <div class="event-body">
+            <span class="tag">Fraud — Fabricated Documents</span>
+            <div class="event-text">Howard transmits 8-document fabricated closing package (Promissory Note, Loan Agreement, Assignment of Membership Interests, Escrow Agreement, Operating Agreement, two Affidavits of Ownership, Vendor Payments schedule) to Blake Simpson, Eric Lomas, and Jason. Presented as binding final loan documents. No funds exist.</div>
+            <div class="thread-id">Thread: 1928beebbf34e0dd</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event fraud">
+        <div class="event-header">
+          <div class="event-date">Oct 17–28, 2024</div>
+          <div class="event-body">
+            <span class="tag">Fraud — Attestation Admission</span>
+            <div class="event-text">Howard promises investor "$3M to hit Eric Lomas's IOLTA account tomorrow or Monday." When funds fail to arrive, he admits the attestation was deliberately hedged. Investor Richard demands accountability and reports Howard to the MA AG.</div>
+            <div class="quote">"I was very careful in my Attestation to use the words 'should' and 'expects' rather than 'will'... Shame on us for relying on an attestation by a licensed attorney under the pains and penalties of perjury." — Investor Richard</div>
+            <div class="thread-id">Thread: 192d5890e25dd3fd</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event frongillo">
+        <div class="event-header">
+          <div class="event-date">Nov 8, 2024</div>
+          <div class="event-body">
+            <span class="tag">Frongillo — No Retainer</span>
+            <div class="event-text">Howard promises Frongillo funding "Monday or Tuesday." No retainer placed. Frongillo engagement remains informal and undisclosed for 15+ more months.</div>
+            <div class="thread-id">Thread: 1930cd4a26b5e5ec</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- PHASE 3 -->
+  <div class="phase">
+    <div class="phase-label">Phase 3: 2025 — 9-Month Undisclosed Parallel Campaign</div>
+    <div class="events">
+
+      <div class="event conflict">
+        <div class="event-header">
+          <div class="event-date">~Mar–Sep 2025</div>
+          <div class="event-body">
+            <span class="tag">Conflict — 9 Months Hidden</span>
+            <div class="event-text">By Howard's own later admission, he spends "close to 9 months speaking with Tom Frongillo" about a civil RICO strategy — without court approval, FRBP 2014 disclosure, or Ken Cuccinelli's knowledge.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event conflict">
+        <div class="event-header">
+          <div class="event-date">Sep 16, 2025</div>
+          <div class="event-body">
+            <span class="tag">Conflict / Undisclosed Fees</span>
+            <div class="event-text">Howard demands Jason sign a consulting fee contract. Simultaneously tells investor Andrew Glantz (X-Claim) that Frongillo's work "should not exceed $100k" — arranging payment for estate-adjacent counsel with no court filing. No FRBP 2014 disclosure ever filed.</div>
+            <div class="thread-id">Threads: 1995405d45e7bae2 / 19953aa9d7f985a0</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event frongillo">
+        <div class="event-header">
+          <div class="event-date">Dec 23, 2025</div>
+          <div class="event-body">
+            <span class="tag">Frongillo — Ghostwrites in Jason's Voice</span>
+            <div class="event-text">Howard drafts an email IN JASON'S NAME to court-approved counsel Cuccinelli, introducing Frongillo as replacement. Subject: "Draft email to Ken copy me." Howard is operating as principal, not advisor.</div>
+            <div class="quote">"Ken, Please meet Tom Frongillo, Esq...Howard has been speaking with Tom for close to 9 months about a civil Rico complaint against Chris Green, NordCap, Nils..."</div>
+            <div class="thread-id">Thread: 19b4ca58894ab7ea</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event frongillo">
+        <div class="event-header">
+          <div class="event-date">Dec 24, 2025</div>
+          <div class="event-body">
+            <span class="tag">Frongillo — Unilateral Plan</span>
+            <div class="event-text">Howard tells Frongillo directly: "My understanding is that Ken would consent to your representing the trustee in bankruptcy as the plaintiff in a civil action against NordCap, Nils, Chris Green..." — planning Cuccinelli's replacement without Jason's instruction.</div>
+            <div class="thread-id">Thread: 19b518196747ee31</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event trustee">
+        <div class="event-header">
+          <div class="event-date">Dec 30, 2025</div>
+          <div class="event-body">
+            <span class="tag">Trustee Contact</span>
+            <div class="event-text">Howard reveals direct phone call with Trustee Lassman. Immediately emails Trustee's counsel DeGiacomo directly — without Jason's counsel Barry Levine — CC'ing Frongillo: "Don Lassman gave me your contact information...I will arrange for Tom's fees to be paid."</div>
+            <div class="thread-id">Threads: 19b706b7b5d55773 / 19b70591f7bf854d</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event warning">
+        <div class="event-header">
+          <div class="event-date">Dec 31, 2025</div>
+          <div class="event-body">
+            <span class="tag">⚠ Written Instruction #1 — IGNORED</span>
+            <div class="event-text">Jason explicitly orders Howard to stop contacting the Trustee. Howard ignores this instruction.</div>
+            <div class="quote">"You have to stop including the trustees in these emails the credibility is below zero right now. This needs to be presented by Barry Levine."</div>
+            <div class="thread-id">Thread: 19b70591f7bf854d</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- PHASE 4 -->
+  <div class="phase">
+    <div class="phase-label">Phase 4: January–February 2026 — Direct Trustee Contact &amp; Bidder Representation</div>
+    <div class="events">
+
+      <div class="event conflict">
+        <div class="event-header">
+          <div class="event-date">Jan 4–5, 2026</div>
+          <div class="event-body">
+            <span class="tag">Conflict — New Intermediary</span>
+            <div class="event-text">Howard emails Barry Levine AND Frongillo simultaneously, directing strategy. Undisclosed third party Bradley Reisenstein forwards Howard's materials to Reed Smith (Herbert Kozlov): "Howard has put the funds together for your services." Another undisclosed fee arrangement.</div>
+            <div class="thread-id">Threads: 19b8b3a1d9cf8398 / 19b8f962ec19ac15 / 19b8b72620550d91</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event critical">
+        <div class="event-header">
+          <div class="event-date">Jan 14, 2026</div>
+          <div class="event-body">
+            <span class="tag">⚑ TRUSTEE — "BID FOR MY CLIENTS"</span>
+            <div class="event-text">Howard emails Trustee Lassman directly (CC: DeGiacomo), subject: "Bid on trustee claims." Requests formal 363 sale notice for unnamed clients. Jason had not yet been formally noticed of the auction.</div>
+            <div class="quote">"Will I be receiving some sort of formal notice of the 363 sale, due dates, etcetera. Please advise so I know how to proceed properly for my clients."</div>
+            <div class="thread-id">Thread: 19bbd4b5986e122b</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event warning">
+        <div class="event-header">
+          <div class="event-date">Jan 16, 2026</div>
+          <div class="event-body">
+            <span class="tag">⚠ Written Instruction #2 — IGNORED</span>
+            <div class="event-text">Howard prepares a draft to DeGiacomo opposing the 363 sale, CC'ing undisclosed third party Reisenstein. Jason again orders Howard to stop.</div>
+            <div class="quote">"Please stop contacting them because you are going to screw the plan up."</div>
+            <div class="thread-id">Thread: 19bc8b5c13aecda5</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event trustee">
+        <div class="event-header">
+          <div class="event-date">Jan 26, 2026</div>
+          <div class="event-body">
+            <span class="tag">Trustee — Insider Knowledge</span>
+            <div class="event-text">Howard demonstrates insider knowledge of NordCap's bidding interest — information only obtainable from private Trustee conversations. Jason states: "I haven't even been noticed that there is going to be an auction."</div>
+            <div class="thread-id">Thread: 19bfada7cf72e9f9</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event critical">
+        <div class="event-header">
+          <div class="event-date">Feb 11, 2026</div>
+          <div class="event-body">
+            <span class="tag">⚑ DIRECT EMAIL TO TRUSTEE + HARRIS BEACH</span>
+            <div class="event-text">Howard emails Trustee Lassman AND both Harris Beach Murtha attorneys directly. Pitches full Frongillo/RICO strategy. Discloses undisclosed third-party fee arrangement. Attacks court-approved counsel Cuccinelli. Barry Levine NOT copied.</div>
+            <div class="quote">"Tom will not be compensated by the trustee like Ken Cuccinelli. I have worked out a fee arrangement with him which will be paid by a third party."</div>
+            <div class="thread-id">Thread: 19c4ebef115f143f</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="event trustee">
+        <div class="event-header">
+          <div class="event-date">Feb 12, 2026</div>
+          <div class="event-body">
+            <span class="tag">Trustee — Rebuff / Stalking Horse Confirmed</span>
+            <div class="event-text">DeGiacomo to Howard: "I previously advised you of the trustee's position...As we discussed before..." — confirming an ongoing pattern of prior contacts. Stalking horse bid confirmed in writing to Howard for the first time.</div>
+            <div class="quote">"There will be an opportunity at some point to make a counteroffer to our stocking horse's asset purchase agreement."</div>
+            <div class="thread-id">Thread: 19c4ebef115f143f / 19c53d56a9247915</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="roles-box">
+    <h3>Howard Jahre's Four Simultaneous Undisclosed Roles (2025–2026)</h3>
+    <table>
+      <tr><td>Debtor's Advisor</td><td>Advising Jason to oppose the sale — ongoing 2024–2026</td></tr>
+      <tr><td>Trustee Lobbyist</td><td>Pitching Frongillo to Trustee to abandon the 363 sale — Dec 2025–Feb 2026</td></tr>
+      <tr><td>Bidder's Representative</td><td>Seeking 363 sale notice "for my clients" — Jan 14, 2026</td></tr>
+      <tr><td>Stalking Horse Ally</td><td>Presenting same team to stalking horse bidder (per Jason's account)</td></tr>
+    </table>
+    <p style="font-size:11px;margin-top:10px;color:#C00000;font-weight:bold;">No FRBP 2014 disclosure was ever filed. No court approval was ever sought. Howard's own introducer described him as the investor's attorney through the entire engagement.</p>
+  </div>
+
+  <div class="footer">
+    All events sourced from jk@jasonkahan.com Gmail records &nbsp;|&nbsp; Thread IDs reference retrievable emails &nbsp;|&nbsp;
+    In re Jason M. Kahan, No. 24-11592 (Bankr. D. Mass.) &nbsp;|&nbsp; Generated June 2026
+  </div>
+
+</div>
+</body>
+</html>
